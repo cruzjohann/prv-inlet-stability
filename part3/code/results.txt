@@ -1,0 +1,27 @@
+Each layout scaled to its own limit: total length / L_crit at the limit,
+then growth rate and end amplitude (% of full lift, 1% start) at 0.97 and 1.03 of the limit
+  straight 2 in                              1.000  [(-0.0379, 0.0), (0.0362, 4.13)]
+  3 in then 2 in, equal halves               1.245  [(-0.0444, 0.0), (0.042, 50.0)]
+  2 in then 3 in, equal halves               0.755  [(-0.0529, 0.0), (0.0486, 50.0)]
+  2 in with 2 in leg at mid-line, leg 0.5 L  0.784  [(-0.0513, 0.0), (0.0473, 50.0)]
+Random layouts: 200, within 2% of the limit and left out: 7, disagreements in the rest: 0
+Hand rule for small changes, L_eq / L (exact, hand rule)
+  1.5 in nozzle, first 10%: 1.063 1.064
+  1.5 in nozzle, first 20%: 1.116 1.123
+  3 in piece, last 10%: 1.115 1.119
+  leg 0.125 L at mid-line: 1.063 1.062
+  leg 0.375 L at mid-line: 1.200 1.188
+  leg 0.625 L at mid-line: 1.359 1.312
+
+L_eq / L_crit                              0.60 0.70 0.75 0.80 0.85 0.90 0.95 1.02    1% start at 0.95 and 1.02, % of full lift
+straight 2 in                                 0    0    0    4    6    7    7    7    [0.0, 3.4]
+3 in then 2 in, equal halves                  0    0    0    4    1    0    1    7    [0.0, 50.0]
+2 in then 3 in, equal halves                  0    0    0    0    3    6    6    7    [0.0, 49.4]
+2 in with 2 in leg at mid-line, leg 0.5 L     0    0    2    1    0    0    0    7    [0.0, 3.8]
+
+Change of the limit length with friction and entrance loss, %
+relief flow, fraction of full-lift flow     0.1   0.5   1.0
+straight 2 in                              +0.08 +0.11 +0.10
+3 in then 2 in, equal halves               +0.04 +0.06 +0.07
+2 in then 3 in, equal halves               +0.15 +0.20 +0.19
+2 in with 2 in leg at mid-line, leg 0.5 L  +0.14 +0.20 +0.23

@@ -3,9 +3,9 @@ for the 2J3 valve at 10% of full-lift flow (constant vessel pressure, no disc da
 import os, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from model import steady, d, mu, sg, ALPHA, YMAX
+from model import steady, d, mu, sg, Z_PIPE as Z, YMAX, LREF, F_V
 
-ms = mu * sg; Z = ALPHA / mu
+ms = mu * sg
 qfull = ms * YMAX * np.sqrt(YMAX + d); q = 0.10 * qfull
 yb, pb = steady(q); S = d / yb
 gc = np.pi / (2 * np.sqrt(3 + 2 * S))          # dimensionless L_crit (QWM)
@@ -25,7 +25,8 @@ def routh_first_column(a1, a2, a3, a4):
 
 
 if __name__ == "__main__":
-    print(f"S = {S:.3f}, onset frequency = {np.sqrt(3 + 2 * S):.3f} omega_v, L_crit = {gc * 3.35:.3f} m")
+    print(f"f_v = {F_V:.1f} Hz, S = {S:.3f}, onset frequency = {np.sqrt(3 + 2 * S):.3f} f_v, "
+          f"L_crit = {gc * LREF:.3f} m")
     for f in (0.8, 1.0, 1.2):
         a = coefficients(f * gc)
         col = routh_first_column(*a)
